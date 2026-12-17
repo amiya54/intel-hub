@@ -129,7 +129,22 @@
   footer a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--line); }
   footer a:hover { color: var(--amber); border-color: var(--amber); }
   footer .repos { margin-top: 8px; font-size: 12px; }
+
+@media(prefers-color-scheme:dark){</style>
+<style id="aisign-css">
+.aisign{position:relative;padding-left:12px;display:flex;flex-direction:column;gap:3px;line-height:1.4;font-family:inherit}
+.aisign::before{content:"";position:absolute;left:0;top:2px;bottom:2px;width:3px;border-radius:2px;background:#e0a524}
+.aisign .l1{font-size:13px;font-weight:700;letter-spacing:.5px}
+.aisign .l2{font-size:11.5px;font-weight:500;letter-spacing:.5px;opacity:.92}
+.aisign.light .l1{color:#0b2545}
+.aisign.light .l2{color:#5b6b7b}
+.aisign.dark .l1{color:#f2c14e}
+.aisign.dark .l2{color:rgba(255,255,255,.94)}
+.aisign.dark::before{background:#f2c14e}
+.aisign.hero-right{position:absolute;right:30px;top:50%;transform:translateY(-50%);text-align:left;max-width:46%}
+@media(max-width:720px){.aisign.hero-right{position:static;transform:none;max-width:none;margin-top:14px}}
 </style>
+
 </head>
 <body>
 <div class="wrap">
@@ -137,6 +152,7 @@
   <header>
     <div class="kicker">技术中心 · 原型</div>
     <h1>技术情报台</h1>
+    <div class="aisign light"><div class="l1">绿色船舶合规与绿能改装决策AI辅助支持系统</div><div class="l2">技术中心低碳技术研发室出品</div></div>
     <div class="rule"></div>
   </header>
 
